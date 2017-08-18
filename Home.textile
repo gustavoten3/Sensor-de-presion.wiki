@@ -1,0 +1,8 @@
+Practica Sensor de Presión
+
+Para la realización de esta practica usaremos el siguiente sensor de Sensor de fuerza resistivo (sen-0066), este es un pequeño sensor de fuerza resistivo con una superficie de 4 mm, este sensor varia su resistencia según la fuerza que se le aplique,cuanto mas se le presione menor sera la resistencia del sensor, este sensor puede detectar presión desde 2 gramos hasta 50 kilogramos, pero por otra parte es un poco delicado si se le aplica mas presión de la que resiste.
+
+Tiene una extensión que termina en dos puntas que se pueden soldar cómodamente. Es muy sencillo de utilizar y puede tener multitud de aplicaciones en muchos proyectos electrónicos que no requieran de gran precisión.
+!
+
+
