@@ -1,0 +1,26 @@
+Practica Sensor de Presión
+
+Para la realización de esta practica usaremos el siguiente sensor de Sensor de fuerza resistivo (sen-0066), este es un pequeño sensor de fuerza resistivo con una superficie de 4 mm, este sensor varia su resistencia según la fuerza que se le aplique,cuanto mas se le presione menor sera la resistencia del sensor, este sensor puede detectar presión desde 2 gramos hasta 50 kilogramos, pero por otra parte es un poco delicado si se le aplica mas presión de la que resiste.
+
+Tiene una extensión que termina en dos puntas que se pueden soldar cómodamente. Es muy sencillo de utilizar y puede tener multitud de aplicaciones en muchos proyectos electrónicos que no requieran de gran precisión.
+!https://www.mgsuperlabs.co.in/estore/image/cache/data/SFE/SEN/09375/09375-1-500x500.jpg!
+El objetivo de esta practica es demostrar el funcionamiento del sensor de presión mediante el uso de arduino.
+
+Materiales:
+* 1 sensor de fuerza resistivo (sen-0066)
+* 1 Arduino
+* 1 Protoboard
+* 1 Led
+* 1 Resistencia
+* Cables para conexión
+
+Procedimiento
+La conexión del sensor de presión, el LED y sus respectivas resistencias con el Arduino, se observan en el siguiente diagrama.
+Como muestra en el diagrama, el cable rojo representa VCC que va conectado en el pin de 5V del Arduino, el cable negro a GND, los cables amarillos son de señal, al pin A0 (Sensor) y el pin 13 (LED). Por lo tanto, el sensor de fuerza o presión conectado a Arduino UNO quedará como se muestra en la figura representativa.
+!https://lh3.googleusercontent.com/-M5LCG_5xkJY/WZZ2ZIZmzqI/AAAAAAAAAlA/Yi-Gzg2eW_QA5EGgKKJhZaFy7A9IpQVpwCL0BGAs/w530-d-h304-p-rw/diagrama.PNG!
+Una vez realizadas todas las conexiones, realizaremos el código para el funcionamiento del sensor de presión.
+En el siguiente link esta el vídeo demostrativo del sensor."https://youtu.be/FN5611sHyBg":Video Demostrativo
+
+
+
+
